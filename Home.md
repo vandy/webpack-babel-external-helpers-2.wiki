@@ -1,3 +1,4 @@
+# How does it work?
 ### What's the matter?
 Using `babel-loader` without `babel-plugin-external-helpers` in Webpack
 ```javascript
