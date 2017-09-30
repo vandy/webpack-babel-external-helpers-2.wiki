@@ -80,7 +80,7 @@ module.exports = {
     module: {
         rules: [{
             test: /\.js$/i,
-            loader: 'babel?presets[]=env',
+            loader: 'babel-loader?presets[]=env',
         }],
     },
     plugins: [
